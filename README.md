@@ -67,14 +67,14 @@ It uses three learned projections:
 
 The attention operation is:
 
-```math
-\operatorname{Attention}(Q,K,V)
+$$
+\mathrm{Attention}(Q,K,V)
 =
-\operatorname{Softmax}
+\mathrm{Softmax}
 \left(
 \frac{QK^\top}{\sqrt{d_k}}+\text{Mask}
 \right)V
-```
+$$
 
 
 The causal mask prevents a token from accessing future positions.
