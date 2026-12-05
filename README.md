@@ -68,12 +68,7 @@ It uses three learned projections:
 The attention operation is:
 
 $$
-\mathrm{Attention}(Q,K,V)
-=
-\mathrm{Softmax}
-\left(
-\frac{QK^\top}{\sqrt{d_k}}+\text{Mask}
-\right)V
+\mathrm{Attention}(Q,K,V) = \mathrm{Softmax}\left(\frac{QK^\top}{\sqrt{d_k}} + \text{Mask}\right)V
 $$
 
 
