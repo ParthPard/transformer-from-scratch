@@ -51,9 +51,9 @@ Positional embeddings provide information about the position of each character i
 
 The two embeddings are added together:
 
-\[
+$$
 X = E_{\text{token}} + E_{\text{position}}
-\]
+$$
 
 ### 2. Self-Attention
 
@@ -67,10 +67,14 @@ It uses three learned projections:
 
 The attention operation is:
 
-\[
-Attention(Q,K,V)=
-Softmax\left(\frac{QK^T}{\sqrt{d_k}}+Mask\right)V
-\]
+$$
+\operatorname{Attention}(Q,K,V)
+=
+\operatorname{Softmax}
+\left(
+\frac{QK^\top}{\sqrt{d_k}} + \text{Mask}
+\right)V
+$$
 
 The causal mask prevents a token from accessing future positions.
 
@@ -141,9 +145,9 @@ The Feed-Forward Network processes each token independently.
 
 It expands the embedding dimension, applies a GELU activation, and projects the representation back to its original dimension.
 
-\[
+$$
 32 \rightarrow 128 \rightarrow 32
-\]
+$$
 
 ### 6. Language Model Head
 
