@@ -72,7 +72,7 @@ $$
 =
 \operatorname{Softmax}
 \left(
-\frac{QK^\top}{\sqrt{d_k}} + \text{Mask}
+\frac{QK^\top}{\sqrt{d_k}}+\text{Mask}
 \right)V
 $$
 
