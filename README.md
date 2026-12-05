@@ -2,7 +2,7 @@
 
 A decoder-only GPT-style language model implemented from scratch using **PyTorch** and trained on the Tiny Shakespeare dataset.
 
-This project explores the internal working of a Transformer by building its components step by step — from token embeddings and self-attention to complete Transformer blocks, training, and text generation.
+This repo explores the internal working of a Transformer by building its components step by step — from token embeddings and self-attention to complete Transformer blocks, training, and text generation.
 
 The goal is not just to use a pre-built Transformer, but to understand how one actually works.
 
@@ -10,7 +10,7 @@ The goal is not just to use a pre-built Transformer, but to understand how one a
 
 ## Project Overview
 
-We build a character-level language model that learns patterns from Shakespeare's writings and generates new text based on those patterns.
+I build a character-level language model that learns patterns from Shakespeare's writings and generates new text based on those patterns.
 
 **Key highlights:**
 - Implemented a decoder-only GPT architecture using PyTorch.
